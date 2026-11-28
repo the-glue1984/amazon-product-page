@@ -17,7 +17,6 @@ A recreation of an Amazon product page built with HTML and CSS as part of my web
 
 ## What I Learned
 
-- Through this project I gained experience with:
 - Structuring product information
 - Working with links and images
 - Applying CSS styling
